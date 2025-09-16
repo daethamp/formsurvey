@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="survey.css">
+</head>
+<body>
+    <h1>SURVEY FORM</h1>
+    <div class="survey">
+        <form>
+            <p align="center">Let us know how can we improve</p>
+            <table id="t1">
+                <tr>
+                    <td  style="float: right;">
+                        <label for="">*Name:</label>
+                    </td>
+                    <td>
+                        <input type="text" placeholder="Enter your name" required>
+                    </td>
+                </tr>
+                <tr>
+                    <td  style="float: right;">
+                        <label for="">*Email:</label>
+                    </td>
+                    <td>
+                        <input type="text" placeholder="Enter your email" required>
+                    </td>
+                </tr>
+                <tr>
+                    <td  style="float: right;">
+                        <label for="">*Age:</label>
+                    </td>
+                    <td>
+                        <input type="number" placeholder="Age" required>
+                    </td>
+                </tr>
+                <tr>
+                    <td></td>
+                    <td>
+                        <input type="file">
+                    </td>
+                </tr>
+                <tr>
+                    <td  style="float: right;">
+                        <label for="">Which option best describes your current role?</label>
+                    </td>
+                    <td>
+                        <select>
+                            <option value="student">Student</option>
+                            <option value="employee">Employee</option>
+                            <option value="part-time">Part-time</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </td>
+                </tr>
+                
+                <tr>
+                    <td  style="text-align: right;">
+                        <label for="" style="margin-top: 4px;">*How likely is that you would recommend this program to a friend?</label>
+                    </td>
+                    <td>
+                        <input type="radio" name="recommend" value="definitely" required>
+                        <label for="">Definitely</label>
+                        <br>
+                        <input type="radio" name="recommend" value="maybe">
+                        <label for="">Maybe</label>
+                        <br>
+                        <input type="radio" name="recommend" value="notsure">
+                        <label for="">Not sure</label>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td  style="float: right;">
+                        <label for="">What do you like most here:</label>
+                    </td>
+                    <td>
+                        <select>
+                            <option>Select an option</option>
+                            <option>Projects"></option>
+                            <option>Staffs"></option>
+                            <option>Abcd"></option>
+                            <option>Efghi"></option>
+                            <option>Other"></option>
+                        </select>
+                    </td>
+                </tr>
+
+                
+                <tr>
+                    <td  style="text-align: right;">
+                        <label for="">Things that should be improved in the future (Check all that apply):</label>
+                    </td>
+                    <td>
+                        <input type="checkbox" value="front-end-projects">
+                        <label for="">Front-end Projects</label>
+                        <br>
+                        <input type="checkbox" value="back-end-projects">
+                        <label for="">Back-end Projects</label>
+                        <br>
+                        <input type="checkbox" value="data-visualization">
+                        <label for="">Data Visualization</label>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td  style="float: right;">
+                        <label for="">Any Comments or Suggestions?</label>
+                    </td>
+                    <td>
+                        <textarea row="60" col="60" placeholder="Enter your comments here..."></textarea>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td colspan="3" align="center">
+                        <button type="submit" href="">Submit</button>
+                    </td>
+                </tr>
+            </table>
+        </form>
+    </div>
+</body>
+</html>
